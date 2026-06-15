@@ -1,0 +1,78 @@
+{
+  "usuarios": [
+    { "id": "1", "nome": "Admin", "email": "admin@sgcursos.com", "senha": "123456", "status": "ativo" },
+    { "id": "2", "nome": "Prof. Carlos Mendes", "email": "carlos@sgcursos.com", "senha": "123456", "status": "ativo" },
+    { "id": "3", "nome": "Prof. Ana Lima", "email": "ana@sgcursos.com", "senha": "123456", "status": "ativo" }
+  ],
+  "categorias": [
+    { "id": "1", "nome": "Programação", "descricao": "Desenvolvimento de software, web e mobile" },
+    { "id": "2", "nome": "Data Science", "descricao": "Análise de dados, machine learning e inteligência artificial" },
+    { "id": "3", "nome": "Design", "descricao": "UI/UX, identidade visual e prototipagem" },
+    { "id": "4", "nome": "Marketing Digital", "descricao": "SEO, redes sociais, tráfego pago e estratégias digitais" },
+    { "id": "5", "nome": "Negócios", "descricao": "Gestão, finanças e empreendedorismo" }
+  ],
+  "trilhas": [
+    { "id": "1", "titulo": "Trilha Desenvolvedor Full Stack", "descricao": "Do zero ao emprego como desenvolvedor web completo", "idCategoria": "1" },
+    { "id": "2", "titulo": "Trilha Analista de Dados", "descricao": "Python, SQL e Machine Learning do zero", "idCategoria": "2" }
+  ],
+  "cursos": [
+    { "id": "1", "titulo": "Desenvolvimento Web com React e TypeScript", "descricao": "Aprenda a construir aplicações web modernas com React, TypeScript e as melhores práticas do mercado. Do zero ao deploy.", "idInstrutor": "2", "idCategoria": "1", "nivel": "Intermediário", "dataPublicacao": "2025-01-10", "totalAulas": 32, "totalHoras": 16 },
+    { "id": "2", "titulo": "Python para Data Science do Zero", "descricao": "Domine Python, Pandas, NumPy e Matplotlib para analisar dados reais e criar visualizações impactantes.", "idInstrutor": "3", "idCategoria": "2", "nivel": "Iniciante", "dataPublicacao": "2025-02-05", "totalAulas": 28, "totalHoras": 14 },
+    { "id": "3", "titulo": "UI/UX Design com Figma", "descricao": "Crie interfaces bonitas e experiências intuitivas. Aprenda os fundamentos de design e prototipagem no Figma.", "idInstrutor": "3", "idCategoria": "3", "nivel": "Iniciante", "dataPublicacao": "2025-03-01", "totalAulas": 22, "totalHoras": 11 },
+    { "id": "4", "titulo": "Marketing Digital Completo", "descricao": "Estratégias de SEO, Google Ads, redes sociais e e-mail marketing para atrair e converter clientes online.", "idInstrutor": "2", "idCategoria": "4", "nivel": "Iniciante", "dataPublicacao": "2025-03-15", "totalAulas": 18, "totalHoras": 9 },
+    { "id": "5", "titulo": "Excel Avançado para Negócios", "descricao": "Fórmulas avançadas, dashboards interativos, tabelas dinâmicas e introdução ao VBA para automatizar tarefas.", "idInstrutor": "2", "idCategoria": "5", "nivel": "Avançado", "dataPublicacao": "2025-04-01", "totalAulas": 20, "totalHoras": 10 }
+  ],
+  "modulos": [
+    { "id": "1", "idCurso": "1", "titulo": "Fundamentos do React", "ordem": 1 },
+    { "id": "2", "idCurso": "1", "titulo": "Componentes e Estado", "ordem": 2 },
+    { "id": "3", "idCurso": "1", "titulo": "TypeScript no React", "ordem": 3 },
+    { "id": "4", "idCurso": "2", "titulo": "Introdução ao Python", "ordem": 1 },
+    { "id": "5", "idCurso": "2", "titulo": "Pandas e NumPy", "ordem": 2 },
+    { "id": "6", "idCurso": "2", "titulo": "Visualização de Dados", "ordem": 3 },
+    { "id": "7", "idCurso": "3", "titulo": "Fundamentos de Design", "ordem": 1 },
+    { "id": "8", "idCurso": "3", "titulo": "Prototipagem no Figma", "ordem": 2 },
+    { "id": "9", "idCurso": "4", "titulo": "SEO e Conteúdo", "ordem": 1 },
+    { "id": "10", "idCurso": "4", "titulo": "Redes Sociais e Ads", "ordem": 2 },
+    { "id": "11", "idCurso": "5", "titulo": "Fórmulas Avançadas", "ordem": 1 },
+    { "id": "12", "idCurso": "5", "titulo": "Dashboards e VBA", "ordem": 2 }
+  ],
+  "aulas": [
+    { "id": "1", "idModulo": "1", "titulo": "O que é React e por que usar?", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 12, "ordem": 1 },
+    { "id": "2", "idModulo": "1", "titulo": "Criando o primeiro componente", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 18, "ordem": 2 },
+    { "id": "3", "idModulo": "2", "titulo": "useState e useEffect", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 22, "ordem": 1 },
+    { "id": "4", "idModulo": "2", "titulo": "Props e comunicação entre componentes", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 20, "ordem": 2 },
+    { "id": "5", "idModulo": "3", "titulo": "Tipando componentes com TypeScript", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 25, "ordem": 1 },
+    { "id": "6", "idModulo": "4", "titulo": "Variáveis, listas e funções em Python", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 20, "ordem": 1 },
+    { "id": "7", "idModulo": "5", "titulo": "Manipulando DataFrames com Pandas", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 30, "ordem": 1 },
+    { "id": "8", "idModulo": "7", "titulo": "Princípios de UI/UX", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 15, "ordem": 1 },
+    { "id": "9", "idModulo": "8", "titulo": "Criando telas no Figma", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 25, "ordem": 1 },
+    { "id": "10", "idModulo": "9", "titulo": "Como o Google ranqueia páginas", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 18, "ordem": 1 },
+    { "id": "11", "idModulo": "11", "titulo": "PROCV, ÍNDICE e CORRESP", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 28, "ordem": 1 },
+    { "id": "12", "idModulo": "12", "titulo": "Criando dashboards dinâmicos", "tipoConteudo": "Video", "urlConteudo": "https://youtube.com", "duracaoMinutos": 35, "ordem": 1 }
+  ],
+  "matriculas": [
+    { "id": "1", "idUsuario": "1", "idCurso": "1", "dataMatricula": "2025-01-15", "dataConclusao": "" },
+    { "id": "2", "idUsuario": "1", "idCurso": "2", "dataMatricula": "2025-02-10", "dataConclusao": "2025-03-20" }
+  ],
+  "certificados": [
+    { "id": "1", "idUsuario": "1", "idCurso": "2", "idTrilha": "2", "codigoVerificacao": "CERT-PY2025", "dataEmissao": "2025-03-20" }
+  ],
+  "planos": [
+    { "id": "1", "nome": "Mensal", "descricao": "Acesso a todos os cursos por 1 mês", "preco": 49.9, "duracaoMeses": 1 },
+    { "id": "2", "nome": "Semestral", "descricao": "Acesso a todos os cursos por 6 meses com desconto", "preco": 199.9, "duracaoMeses": 6 },
+    { "id": "3", "nome": "Anual", "descricao": "Acesso ilimitado por 1 ano — melhor custo-benefício", "preco": 349.9, "duracaoMeses": 12 }
+  ],
+  "assinaturas": [
+    { "id": "1", "idUsuario": "1", "idPlano": "3", "dataInicio": "2025-01-01", "dataFim": "2026-01-01" }
+  ],
+  "pagamentos": [
+    { "id": "1", "idAssinatura": "1", "valorPago": 349.9, "dataPagamento": "2025-01-01", "metodoPagamento": "Cartão de Crédito", "idTransacaoGateway": "TXN-2025-001", "dataFim": "2026-01-01" }
+  ],
+  "progresso_aulas": [
+    { "id": "1", "idUsuario": "1", "idAula": "1", "dataConclusao": "2025-02-10", "status": "Concluído" }
+  ],
+  "avaliacoes": [
+    { "id": "1", "idUsuario": "1", "idCurso": "2", "nota": 5, "comentario": "Excelente curso, muito didático!", "dataAvaliacao": "2025-03-21" }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
